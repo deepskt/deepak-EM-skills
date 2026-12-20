@@ -3,9 +3,9 @@
 ## Me
 | Field | Value |
 |---|---|
-| Name | Sam Rivera |
+| Name | Deepak kumhar |
 | Role | Engineering Manager |
-| Email | sam.rivera@example.com |
+| Email | deepak.kumhar@example.com |
 | Chat ID | `users/EM_0000` |
 
 ## Manager
